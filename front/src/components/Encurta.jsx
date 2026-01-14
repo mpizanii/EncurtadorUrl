@@ -28,8 +28,8 @@ function Encurta() {
 
     try {
       const endpoint = tipoEncurtamento === 'automatico' 
-        ? 'http://localhost:5144/encurtar' 
-        : 'http://localhost:5144/encurtar/linkPersonalizado';
+        ? 'http://localhost:5025/encurtar' 
+        : 'http://localhost:5025/encurtar/linkPersonalizado';
 
       const body = tipoEncurtamento === 'automatico'
         ? { urlOriginal }
